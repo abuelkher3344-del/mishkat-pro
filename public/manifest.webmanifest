@@ -1,0 +1,42 @@
+{
+  "id": "/mishkat-pro/",
+  "name": "مِشكاة القرآن برو — Mishkat Pro",
+  "short_name": "مِشكاة القرآن",
+  "description": "المصحف التفاعلي بأكثر من 20 قارئاً، التحفيظ الذكي بالصوت، صانع الريلز القرآنية، السكينة النفسية، مُنظّم الختمة والتفسير، أشبال القرآن، ومواقيت الصلاة بأذان الحرمين والرياض.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "dir": "rtl",
+  "lang": "ar",
+  "theme_color": "#0B131E",
+  "background_color": "#0B131E",
+  "categories": ["books", "education", "lifestyle"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-192-maskable.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.abuelkher3344_del.mishkatpro",
+      "sha256_cert_fingerprints": [
+        "F2:4C:DC:B5:C5:FC:B5:89:DB:64:54:44:A0:98:84:11:DB:0D:E5:E0:F8:12:A9:A1:FF:9C:92:3F:16:75:E5:59"
+      ]
+    }
+  }
+]

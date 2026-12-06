@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-main: #0B131E;
+    --bg-card: #132030;
+    --bg-card-alt: #18283B;
+    --border-subtle: #1F3248;
+    --text-primary: #F1F5F9;
+    --text-secondary: #94A3B8;
+    --accent-gold: #D4AF37;
+    --accent-emerald: #10B981;
+  }
+
+  html.light {
+    --bg-main: #FAF6EE;
+    --bg-card: #FFFDF8;
+    --bg-card-alt: #F3ECE0;
+    --border-subtle: #E4D8C1;
+    --text-primary: #1A242D;
+    --text-secondary: #5B6670;
+    --accent-gold: #A8821D;
+    --accent-emerald: #059669;
+  }
+
+  html, body, #root {
+    width: 100%;
+    height: 100dvh;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: 'Cairo', 'Tajawal', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-quran {
+  font-family: 'Amiri Quran', 'Scheherazade New', 'Traditional Arabic', serif;
+  line-height: 2.35;
+  letter-spacing: 0;
+  word-spacing: 2px;
+}
+
+.font-quran-alt {
+  font-family: 'Scheherazade New', 'Amiri Quran', serif;
+  line-height: 2.2;
+}
+
+.font-ui {
+  font-family: 'Cairo', 'Tajawal', sans-serif;
+}
+
+/* Smooth GPU-friendly scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.28);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.5);
+}
+
+/* Crisp hardware-accelerated button press */
+.btn-press {
+  transition: transform 0.12s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+.btn-press:active {
+  transform: scale(0.97);
+}
+
+/* Subtle Islamic geometric dot grid (no blur/filters) */
+.islamic-pattern {
+  background-image: radial-gradient(rgba(212, 175, 55, 0.08) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* Breathing ring animation */
+@keyframes breathePulse {
+  0%, 100% { transform: scale(0.88); opacity: 0.72; }
+  50% { transform: scale(1.12); opacity: 1; }
+}
+.animate-breathe {
+  animation: breathePulse 8s ease-in-out infinite;
+}
+
+/* Safe area padding helpers */
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+.pt-safe {
+  padding-top: max(0.5rem, env(safe-area-inset-top));
+}
